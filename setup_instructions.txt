@@ -1,0 +1,12 @@
+How to prepare the repository:
+
+1. Copy the scripts align_stl.py and calculation_visualisation.py into the repository root.
+2. Keep README.md, requirements.txt, .gitignore, and LICENSE in the root.
+3. Create a virtual environment:
+   python -m venv .venv
+4. Activate it:
+   .venv\Scripts\activate
+5. Install dependencies:
+   pip install -r requirements.txt
+6. Run the scripts using the examples from README.md.
+7. Commit all files and push to GitHub.
